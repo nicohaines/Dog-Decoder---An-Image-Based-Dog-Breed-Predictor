@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Decoder</title>
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="heading-row">
+            <div class="heading-icon">
+                <h1><i class="fa-solid fa-paw"></i></h1>
+            </div>
+            <h1 class="etna">Dog Decoder</h1>
+        </div>
+
+        <div class="content">
+            <div class="left-side">
+                <i class="fa-solid fa-paw background-icon one"></i>
+                <i class="fa-solid fa-paw background-icon two"></i>
+                <div class="left-side-heading">
+                    <h2 class="etna"><i class="fa-solid fa-paw"></i> Dog Decoder</h2>
+                    <h3>Identify dog breeds from an image</h3>
+                    <div class="block"></div>
+                    <p>Upload a photo of a dog, and our model will predict its breed, including confidence scores!</p>
+                    <p>The image must be in JPG, JPEG, or PNG format.</p>
+                </div>
+                <div class="left-side-content">
+                    <h3 class="etna">How to use</h3>
+                    <ol>
+                        <li>Click upload image or drag and drop a photo</li>
+                        <li>Choose a clear image of a dog</li>
+                        <li>View the predicted breed and other matches</li>
+                    </ol>
+                    <label for="upload-image" class="upload-container">
+                        <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                        <span class="upload-btn etna">Upload Image</span>
+                        <input type="file" id="upload-image" accept=".jpg,.jpeg,.png,image/jpeg,image/png" hidden>
+                    </label>
+                    <p id="upload-error" class="upload-error" role="alert" hidden></p>
+                </div>
+            </div>
+            <div class="right-side">
+                <div id="loading-overlay" class="loading-overlay">
+                    <div class="spinner"></div>
+                </div>
+                <div class="image-container">
+                    <button type="button" class="trash-btn" id="clear-image" aria-label="Remove image">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                    <img id="uploaded-image" src="https://cdn.akc.org/Marketplace/Breeds/Bernese_Mountain_Dog_SERP.jpg"
+                        alt="Uploaded Dog Image">
+                </div>
+
+                <div class="results-card" id="results-card">
+                    <h3 class="etna">Classification Result</h3>
+                    <div class="top-result etna">
+                        <i class="fa-solid fa-paw result-paw"></i>
+                        <span class="top-breed" id="top-breed">Bernese Mountain Dog</span>
+                        <div class="confidence-group">
+                            <span class="top-confidence" id="top-confidence">95.4%</span>
+                            <span class="confidence-label">Confidence</span>
+                        </div>
+                    </div>
+
+                    <h4 class="etna">Other Possible Matches</h4>
+                    <ol class="other-matches" id="other-matches">
+                        <li class="other-match">Greater Swiss Mountain Dog <span class="match-score">2.3%</span></li>
+                        <li class="other-match">Appenzeller Sennenhund <span class="match-score">1.2%</span></li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js?v=3"></script>
+</body>
+
+</html>
