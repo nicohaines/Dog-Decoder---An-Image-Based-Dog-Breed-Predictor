@@ -1,0 +1,7 @@
+,lhasa,shih-tzu,eskimo_dog,siberian_husky,american_staffordshire_terrier,staffordshire_bullterrier
+lhasa,7,6,0,0,0,0
+shih-tzu,6,15,0,0,0,0
+eskimo_dog,0,0,1,6,0,0
+siberian_husky,0,0,4,9,0,0
+american_staffordshire_terrier,0,0,0,0,7,5
+staffordshire_bullterrier,0,0,0,0,3,11
